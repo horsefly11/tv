@@ -563,6 +563,8 @@ https://nrvideo1.newradio.it:1936/vmbjrayngd/vmbjrayngd/chunklist_w162809402.m3u
 https://stream10.xdevel.com/video0s977516-2077/stream/chunks.m3u8
 #EXTINF:-1 tvg-id="" group-title="LAZIO" tvg-logo="https://horsefly11.github.io/tv/extra-fr.png",194 Extra TV Live Frosinone
 https://rst2.saiuzwebnetwork.it:8081/extratvlive/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="" group-title="LAZIO" tvg-logo="https://horsefly11.github.io/tv/rietilife.png",210 Rieti Life
+https://acdn.ak-stream-videoplatform.sky.it/hls/2026/11/27/1143379/master/720p/stream.m3u8
 #EXTINF:-1 tvg-id="" group-title="LAZIO" tvg-logo="https://horsefly11.github.io/tv/radiolatina.png",212 Radio Latina
 https://media.velcom.it:8081/RadioLatinaTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="" group-title="LAZIO" tvg-logo="https://horsefly11.github.io/tv/leon.png",Radio Leon Roma 
