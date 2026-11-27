@@ -43,7 +43,7 @@ https://cdn3.wowza.com/5/MVFNZnRHbnliTDI2/radio_playtag1/playtag/chunklist.m3u8
 #EXTINF:-1 tvg-id="" group-title="CAMPANIA" tvg-logo="https://horsefly11.github.io/tv/rtccava.png",181 RTC Quarta Rete Cava Dei Tirreni (SA)
 https://msh0232.stream.seeweb.it/live/stream00.sdp/chunklist_w1854579579.m3u8
 #EXTINF:-1 tvg-id="" group-title="CAMPANIA" tvg-logo="https://horsefly11.github.io/tv/canale21.png",10 Canale 21 Napoli
-https://streamcdnr1-0ff9dd7fe9b64bc08a5fc4ed525454c3.msvdn.net/live/S38994111/B7j0ql4XaZtE/chunklist_b928000.m3u8
+https://ch21napoli-cdn.encoders.immergo.tv/1/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="" group-title="CAMPANIA" tvg-logo="https://horsefly11.github.io/tv/telea.png",13 Tele A Napoli
 https://cdn-eu-west-prod-ingest-infra-dacast-com.akamaized.net/87ea1bcb-43b8-40fe-99d3-6f56420a9124/source/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="CAMPANIA" tvg-logo="https://horsefly11.github.io/tv/canale8.png",14 Canale 8 Napoli
@@ -63,7 +63,7 @@ https://stream10.xdevel.com/video0s978967-3218/stream/chunks.m3u8
 #EXTINF:-1 tvg-id="" group-title="CAMPANIA" tvg-logo="https://horsefly11.github.io/tv/nuvola.png",80 Nuvola TV Ischia (NA)
 https://stream.nuvola.tv:8181/memfs/4aaa6328-1879-4ebf-b18a-498146d0c61c_output_0.m3u8
 #EXTINF:-1 tvg-id="" group-title="CAMPANIA" tvg-logo="https://horsefly11.github.io/tv/ischia.png",81 TeleIschia (NA)
-https://rst2.saiuzwebnetwork.it:8081/teleischia/tracks-v1a1/mono.ts.m3u8
+https://57068da1deb21.streamlock.net/livetv/livetv/chunklist_w1527670791.m3u8
 #EXTINF:-1 tvg-id="" group-title="CAMPANIA" tvg-logo="https://horsefly11.github.io/tv/media.png",82 Media TV San Salvatore Telesino (BN)
 https://stream3.aswifi.it/mediatv/stream/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="CAMPANIA" tvg-logo="https://horsefly11.github.io/tv/tvluna.png",83 TVM Luna Napoli
@@ -1035,6 +1035,8 @@ https://648026e87a75e.streamlock.net/telemessina/telemessina/chunklist_w19838439
 https://5db313b643fd8.streamlock.net/teleacras/teleacras/chunklist_w708941343.m3u8
 #EXTINF:-1 tvg-id="" group-title="SICILIA" tvg-logo="https://horsefly11.github.io/tv/iblea.png",79 TeleIblea Ragusa
 https://64b16f23efbee.streamlock.net/teleiblea/teleiblea/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="SICILIA" tvg-logo="https://horsefly11.github.io/tv/coretv.png",79 Core TV Trapani
+https://64b16f23efbee.streamlock.net/coretv/coretv/chunklist_w420721216.m3u8
 #EXTINF:-1 tvg-id="" group-title="SICILIA" tvg-logo="https://horsefly11.github.io/tv/ondatv.png",90 Onda TV Sant'Agata di Militello (ME)
 https://5926fc9c7c5b2.streamlock.net/9040/9040/chunklist_w1247497225.m3u8
 #EXTINF:-1 tvg-id="" group-title="SICILIA" tvg-logo="https://horsefly11.github.io/tv/mistretta.png",90 Telemistretta (ME)
